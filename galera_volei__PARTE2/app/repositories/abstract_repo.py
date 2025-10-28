@@ -1,0 +1,9 @@
+from typing import Protocol, Optional, List, Dict
+
+class IJogadorRepository(Protocol):
+    def criar(self, jogador_dict: Dict) -> Dict:
+        ...
+    def get(self, jogador_id: int) -> Optional[Dict]:
+        ...
+    def listar(self) -> List[Dict]:
+        ...

@@ -1,0 +1,34 @@
+{
+  "zip_path": "/mnt/data/galera_volei_final_corrigido.zip",
+  "extracted_to": "/mnt/data/galera_volei_inspect",
+  "top_level": [
+    "app",
+    "README.md",
+    "requirements.txt",
+    "run.sh",
+    "ARCHITECTURE.md",
+    "galera_volei_collection.json"
+  ],
+  "sample_files": [
+    "/mnt/data/galera_volei_inspect/README.md",
+    "/mnt/data/galera_volei_inspect/requirements.txt",
+    "/mnt/data/galera_volei_inspect/galera_volei_collection.json",
+    "/mnt/data/galera_volei_inspect/app/__init__.py",
+    "/mnt/data/galera_volei_inspect/app/main.py",
+    "/mnt/data/galera_volei_inspect/app/controllers/__init__.py",
+    "/mnt/data/galera_volei_inspect/app/controllers/jogador_controller.py",
+    "/mnt/data/galera_volei_inspect/app/controllers/partida_controller.py",
+    "/mnt/data/galera_volei_inspect/app/controllers/convite_controller.py",
+    "/mnt/data/galera_volei_inspect/app/controllers/ranking_controller.py",
+    "/mnt/data/galera_volei_inspect/app/repositories/__init__.py",
+    "/mnt/data/galera_volei_inspect/app/repositories/jogador_repo.py",
+    "/mnt/data/galera_volei_inspect/app/repositories/partida_repo.py",
+    "/mnt/data/galera_volei_inspect/app/repositories/convite_repo.py",
+    "/mnt/data/galera_volei_inspect/app/repositories/abstract_repo.py",
+    "/mnt/data/galera_volei_inspect/app/schemas/__init__.py",
+    "/mnt/data/galera_volei_inspect/app/schemas/jogador_schema.py",
+    "/mnt/data/galera_volei_inspect/app/schemas/partida_schema.py",
+    "/mnt/data/galera_volei_inspect/app/schemas/adesao_schema.py",
+    "/mnt/data/galera_volei_inspect/app/schemas/aprovacao_schema.py"
+  ]
+}

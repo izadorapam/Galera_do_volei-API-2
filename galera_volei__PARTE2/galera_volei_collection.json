@@ -1,0 +1,113 @@
+{
+  "info": {
+    "name": "Galera Vôlei - Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Coleção para importação no ApiDog / Postman. Ajustar base_url para http://127.0.0.1:8000"
+  },
+  "item": [
+    {
+      "name": "Listar jogadores",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/jogadores",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "jogadores"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Criar jogador",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nome\": \"Maria Silva\", \"email\": \"maria@example.com\", \"idade\": 25}"
+        },
+        "url": {
+          "raw": "{{base_url}}/jogadores",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "jogadores"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Criar partida",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"titulo\": \"Partida Amistosa\", \"data\": \"2025-11-01T10:00:00\", \"local\": \"Quadra 1\", \"jogadores\": []}"
+        },
+        "url": {
+          "raw": "{{base_url}}/partidas",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "partidas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar partidas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/partidas",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "partidas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar ranking",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/ranking",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "ranking"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}
